@@ -15,14 +15,6 @@ Maintainers: after updating the formula, run the manual
 [Claudex Homebrew verification](.github/workflows/verify-claudex.yml) on `main`.
 It installs the published package, runs its test, and audits the formula on macOS.
 
-## Beamo Flasher CLI
-
-Install [Beamo Flasher](https://beamo.tech/flasher-download) with:
-
-```sh
-brew install BeamoINT/tap/beamo-flasher
-bflash --help
-```
 
 ## BrowserSSH
 
